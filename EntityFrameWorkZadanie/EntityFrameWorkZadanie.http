@@ -1,0 +1,6 @@
+@EntityFrameWorkZadanie_HostAddress = http://localhost:5074
+
+GET {{EntityFrameWorkZadanie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
